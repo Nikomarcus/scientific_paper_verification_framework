@@ -1,0 +1,13 @@
+{
+  "input_file": "/Users/naveenverma/Documents/New Project/arXivLatexScraper_v2/data/computer science/index.json",
+  "total_records": 1999,
+  "records_with_doi": 607,
+  "records_without_doi": 1392,
+  "crossref_status_counts": {
+    "NO_RETRACTION_RELATION_FOUND": 585,
+    "NO_DOI": 1392,
+    "CORRECTION": 9,
+    "NOT_FOUND_IN_CROSSREF": 13
+  },
+  "note": "No DOI or no Crossref retraction relation is not proof that a paper has never been retracted. Crossref update metadata is incomplete."
+}

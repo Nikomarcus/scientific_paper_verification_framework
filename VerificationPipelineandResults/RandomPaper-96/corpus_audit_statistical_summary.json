@@ -1,0 +1,46 @@
+{
+  "audit": "corpus_audit",
+  "total_records": 96,
+  "metadata_counts": {
+    "with_doi": 82,
+    "without_doi": 14,
+    "with_journal_ref": 37,
+    "without_journal_ref": 59,
+    "without_both_doi_and_journal_ref": 14
+  },
+  "wilson_95_confidence_intervals": {
+    "records_without_doi": {
+      "successes": 14,
+      "total": 96,
+      "proportion": 0.14583333333333334,
+      "wilson_95_ci_lower": 0.0889012461783118,
+      "wilson_95_ci_upper": 0.2300199249567662
+    },
+    "records_without_journal_ref": {
+      "successes": 59,
+      "total": 96,
+      "proportion": 0.6145833333333334,
+      "wilson_95_ci_lower": 0.5146051824336462,
+      "wilson_95_ci_upper": 0.7057438504344169
+    },
+    "records_without_doi_or_journal_ref": {
+      "successes": 14,
+      "total": 96,
+      "proportion": 0.14583333333333334,
+      "wilson_95_ci_lower": 0.0889012461783118,
+      "wilson_95_ci_upper": 0.2300199249567662
+    }
+  },
+  "crossref_status_counts": {
+    "RETRACTED": 81,
+    "NO_DOI": 14,
+    "NO_RETRACTION_RELATION_FOUND": 1
+  },
+  "rule_of_three": {
+    "eligible_successful_crossref_checks": 82,
+    "observed_retraction_relations": 81,
+    "approximate_upper_95_bound": null,
+    "applicable": false,
+    "interpretation": "Not applicable: a retraction relation was observed or there were no successful checks."
+  }
+}
