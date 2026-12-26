@@ -1,0 +1,9 @@
+{
+    "key": "77594526aad58a6aa07485afa04273e17ee6071cc8c8053b3a397eae502d6e28",
+    "model": "allenai/scibert_scivocab_uncased",
+    "revision": null,
+    "max_length": 256,
+    "pooling": "attention_masked_mean",
+    "documents": 1999,
+    "embedding_dimension": 768
+}

@@ -1,0 +1,61 @@
+query,rank,arxiv_id,title,similarity_score
+effectiveness of hydroxychloroquine for COVID-19 treatment,1,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.727888
+effectiveness of hydroxychloroquine for COVID-19 treatment,2,2005.11057v1,Risk scoring calculation for the current NHSx contact tracing app,0.724382
+effectiveness of hydroxychloroquine for COVID-19 treatment,3,2003.00305v1,Control Efficacy on COVID-19,0.72083
+effectiveness of hydroxychloroquine for COVID-19 treatment,4,2007.00268v6,Reply to Zhang et al.: Linear regression does not encapsulate the effect of non-pharmaceutical interventions on the number of COVID-19 cases,0.720068
+effectiveness of hydroxychloroquine for COVID-19 treatment,5,2103.14904v1,Interrupting vaccination policies can greatly spread SARS-CoV-2 and enhance mortality from COVID-19 disease: the AstraZeneca case for France and Italy,0.719076
+effectiveness of hydroxychloroquine for COVID-19 treatment,6,2003.12068v1,Modelling Recovered Cases and Death Probabilities for the COVID-19 Outbreak,0.717415
+effectiveness of hydroxychloroquine for COVID-19 treatment,7,2003.14098v3,Asymptomatic infectives and $R_0$ for COVID,0.716035
+effectiveness of hydroxychloroquine for COVID-19 treatment,8,2003.03775v1,Data Analysis for the COVID-19 early dynamics in Northern Italy. The effect of first restrictive measures,0.715908
+effectiveness of hydroxychloroquine for COVID-19 treatment,9,2003.00751v1,Regulation of interferon production as a potential strategy for COVID-19 treatment,0.714687
+effectiveness of hydroxychloroquine for COVID-19 treatment,10,2004.08491v1,Is the anti-filarial drug diethylcarbamazine useful to treat COVID-19?,0.710982
+COVID-19 transmission dynamics and reproduction number estimates,1,2003.14098v3,Asymptomatic infectives and $R_0$ for COVID,0.766122
+COVID-19 transmission dynamics and reproduction number estimates,2,2005.08134v2,Parameter Estimation from ICC curves,0.757713
+COVID-19 transmission dynamics and reproduction number estimates,3,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.757403
+COVID-19 transmission dynamics and reproduction number estimates,4,2003.09875v4,A multi-region variant of the SIR model and its extensions,0.753835
+COVID-19 transmission dynamics and reproduction number estimates,5,2003.00305v1,Control Efficacy on COVID-19,0.750382
+COVID-19 transmission dynamics and reproduction number estimates,6,2004.06450v2,Role of a Habitat's Air Humidity in Covid-19 Mortality,0.74587
+COVID-19 transmission dynamics and reproduction number estimates,7,2006.06530v2,Age-structured estimation of COVID-19 ICU demand from low quality data,0.743576
+COVID-19 transmission dynamics and reproduction number estimates,8,2012.13792v1,Analytical solution of SEIR model describing the free spread of the COVID-19 pandemic,0.740643
+COVID-19 transmission dynamics and reproduction number estimates,9,2005.11057v1,Risk scoring calculation for the current NHSx contact tracing app,0.736481
+COVID-19 transmission dynamics and reproduction number estimates,10,2006.00926v1,SEI1I2HRSVM model applied to the coronavirus pandemic (COVID-19) in Paraguay,0.730139
+mortality risk factors in hospitalized COVID-19 patients,1,2007.04381v1,Infection fatality ratio of SARS-CoV-2 in Italy,0.733628
+mortality risk factors in hospitalized COVID-19 patients,2,2208.07717v1,A new fractional model in Caputo sense for studying the dynamics of COVID-19 spread in France,0.727524
+mortality risk factors in hospitalized COVID-19 patients,3,2211.08485v1,Vital Measurements of Hospitalized COVID-19 Patients as a Predictor of Long COVID: An EHR-based Cohort Study from the RECOVER Program in N3C,0.72591
+mortality risk factors in hospitalized COVID-19 patients,4,2003.03775v1,Data Analysis for the COVID-19 early dynamics in Northern Italy. The effect of first restrictive measures,0.725258
+mortality risk factors in hospitalized COVID-19 patients,5,2003.09875v4,A multi-region variant of the SIR model and its extensions,0.725215
+mortality risk factors in hospitalized COVID-19 patients,6,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.722185
+mortality risk factors in hospitalized COVID-19 patients,7,2103.14904v1,Interrupting vaccination policies can greatly spread SARS-CoV-2 and enhance mortality from COVID-19 disease: the AstraZeneca case for France and Italy,0.71859
+mortality risk factors in hospitalized COVID-19 patients,8,2004.06450v2,Role of a Habitat's Air Humidity in Covid-19 Mortality,0.714525
+mortality risk factors in hospitalized COVID-19 patients,9,2303.16644v2,Policy lessons from the Italian pandemic of Covid-19,0.71345
+mortality risk factors in hospitalized COVID-19 patients,10,2006.00926v1,SEI1I2HRSVM model applied to the coronavirus pandemic (COVID-19) in Paraguay,0.712597
+effect of lockdown measures on COVID-19 spread,1,2003.14098v3,Asymptomatic infectives and $R_0$ for COVID,0.750995
+effect of lockdown measures on COVID-19 spread,2,2012.02628v1,A Mitigation Score for COVID-19,0.740977
+effect of lockdown measures on COVID-19 spread,3,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.731785
+effect of lockdown measures on COVID-19 spread,4,2004.12462v1,Ending the COVID-19 epidemic in the United Kingdom,0.72568
+effect of lockdown measures on COVID-19 spread,5,2003.00305v1,Control Efficacy on COVID-19,0.723622
+effect of lockdown measures on COVID-19 spread,6,2104.04602v2,Second quantization approach to COVID-19 epidemic,0.723511
+effect of lockdown measures on COVID-19 spread,7,2004.12338v1,The impact of a nation-wide lockdown on COVID-19 transmissibility in Italy,0.72201
+effect of lockdown measures on COVID-19 spread,8,2003.09875v4,A multi-region variant of the SIR model and its extensions,0.72075
+effect of lockdown measures on COVID-19 spread,9,2003.03775v1,Data Analysis for the COVID-19 early dynamics in Northern Italy. The effect of first restrictive measures,0.720578
+effect of lockdown measures on COVID-19 spread,10,2410.00921v1,"PREPARE: PREdicting PAndemic's REcurring Waves Amidst Mutations, Vaccination, and Lockdowns",0.720253
+COVID-19 vaccine effectiveness and immune response,1,2003.14098v3,Asymptomatic infectives and $R_0$ for COVID,0.729608
+COVID-19 vaccine effectiveness and immune response,2,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.726459
+COVID-19 vaccine effectiveness and immune response,3,2012.02628v1,A Mitigation Score for COVID-19,0.720963
+COVID-19 vaccine effectiveness and immune response,4,2003.09875v4,A multi-region variant of the SIR model and its extensions,0.719015
+COVID-19 vaccine effectiveness and immune response,5,2004.04144v1,Modeling strict age-targeted mitigation strategies for COVID-19,0.716514
+COVID-19 vaccine effectiveness and immune response,6,2005.11057v1,Risk scoring calculation for the current NHSx contact tracing app,0.716326
+COVID-19 vaccine effectiveness and immune response,7,2004.06450v2,Role of a Habitat's Air Humidity in Covid-19 Mortality,0.715677
+COVID-19 vaccine effectiveness and immune response,8,2004.03806v1,Proposing a fungal metabolite-Flaviolin as a potential inhibitor of 3CLpro of novel coronavirus SARS-CoV2 using docking and molecular dynamics,0.713734
+COVID-19 vaccine effectiveness and immune response,9,2003.00751v1,Regulation of interferon production as a potential strategy for COVID-19 treatment,0.712276
+COVID-19 vaccine effectiveness and immune response,10,2006.00926v1,SEI1I2HRSVM model applied to the coronavirus pandemic (COVID-19) in Paraguay,0.71162
+machine learning for COVID-19 diagnosis from medical images,1,2009.03068v1,Uncovering the Corona Virus Map Using Deep Entities and Relationship Models,0.749763
+machine learning for COVID-19 diagnosis from medical images,2,2003.11597v1,COVID-19 Image Data Collection,0.730196
+machine learning for COVID-19 diagnosis from medical images,3,2008.05644v1,A Deep Learning Approach for COVID-19 Trend Prediction,0.72919
+machine learning for COVID-19 diagnosis from medical images,4,2105.06141v1,A hybrid machine learning/deep learning COVID-19 severity predictive model from CT images and clinical data,0.724254
+machine learning for COVID-19 diagnosis from medical images,5,2008.03135v1,Visualization and machine learning for forecasting of COVID-19 in Senegal,0.723985
+machine learning for COVID-19 diagnosis from medical images,6,2003.09875v4,A multi-region variant of the SIR model and its extensions,0.721352
+machine learning for COVID-19 diagnosis from medical images,7,2112.07285v1,"Automatic COVID-19 disease diagnosis using 1D convolutional neural network and augmentation with human respiratory sound based on parameters: cough, breath, and voice",0.720057
+machine learning for COVID-19 diagnosis from medical images,8,2004.01275v6,AI4COVID-19: AI Enabled Preliminary Diagnosis for COVID-19 from Cough Samples via an App,0.714426
+machine learning for COVID-19 diagnosis from medical images,9,2110.09239v1,EIHW-MTG: Second DiCOVA Challenge System Report,0.713209
+machine learning for COVID-19 diagnosis from medical images,10,2305.12741v1,Coswara: A respiratory sounds and symptoms dataset for remote screening of SARS-CoV-2 infection,0.712832
