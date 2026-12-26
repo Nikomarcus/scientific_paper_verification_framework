@@ -1,0 +1,63 @@
+{
+  "name": "arXivScraper",
+  "title": "Application for arXiv preprint extraction",
+  "version": "1.1.0", 
+  "description" : "Python code for extracting preprints based on query with a rate limiter to reduce server load with parallel processing.",
+  "main_script": "CLIapp.py",
+  "entry_point": "python CLIapp.py",
+  "python_requires": ">=3.9",
+  "dependencies": {
+    "runtime": [
+      "rich"
+    ],
+    "standard_library": [
+      "csv",
+      "asyncio",
+      "argparser",
+      "difflib",
+      "json",
+      "logging",
+      "math",
+      "os",
+      "re",
+      "time",
+      "urllib",
+      "pathlib",
+      "typing",
+      "pymupdf",
+      "aiohttp",
+      "rich",
+      "hashlib",
+      "gzip",
+      "tarfile",
+      "shutil"
+    ]
+  },
+  "external_services": [
+    {
+      "name": "arXiv",
+      "purpose": "Retrieves preprints through API"
+    }
+  ],
+  "configuration": {
+    "Respect their server": "Please follow the protocols"
+  },
+  "input": {
+    "format": "query",
+    "structure": "identified by CLI",
+    "record_fields": [
+      "id",
+      "title",
+      "doi",
+      "journal_ref"
+    ]
+  },
+  "outputs": [
+    "latex",
+    "pdfs",
+    "sources",
+    "index file for analysis"
+  ],
+
+  "license": null
+}
