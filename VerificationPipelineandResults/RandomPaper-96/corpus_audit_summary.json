@@ -1,0 +1,43 @@
+{
+  "audit": "corpus_audit",
+  "total": 96,
+  "with_doi": 82,
+  "without_doi": 14,
+  "with_journal_ref": 37,
+  "without_journal_ref": 59,
+  "without_both": 14,
+  "wilson_95": {
+    "records_without_doi": {
+      "k": 14,
+      "n": 96,
+      "p": 0.14583333333333334,
+      "ci95_low": 0.0889012461783118,
+      "ci95_high": 0.2300199249567662
+    },
+    "records_without_journal_ref": {
+      "k": 59,
+      "n": 96,
+      "p": 0.6145833333333334,
+      "ci95_low": 0.5146051824336462,
+      "ci95_high": 0.7057438504344169
+    },
+    "records_without_doi_or_journal_ref": {
+      "k": 14,
+      "n": 96,
+      "p": 0.14583333333333334,
+      "ci95_low": 0.0889012461783118,
+      "ci95_high": 0.2300199249567662
+    }
+  },
+  "status_counts": {
+    "RETRACTED": 81,
+    "NO_DOI": 14,
+    "NO_RETRACTION_RELATION_FOUND": 1
+  },
+  "rule_of_three": {
+    "eligible_checks": 82,
+    "retractions": 81,
+    "upper_95": null,
+    "applicable": false
+  }
+}
