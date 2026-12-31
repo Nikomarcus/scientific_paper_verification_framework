@@ -1,6 +1,0 @@
-query,rank,arXiv_id,title,siimilarity_score
-What is COVID-19?,1,2502.10471v4,Stochastic mutation as a mechanism for the emergence of SARS-CoV-2 new variants -- A Scientific Conjecture on Artificial Intelligence Paradigm,0.689
-What is COVID-19?,2,2003.14098v3,Asymptomatic infectives and $R_0$ for COVID,0.6867
-What is COVID-19?,3,2003.11597v1,COVID-19 Image Data Collection,0.6842
-What is COVID-19?,4,2003.10434v1,Translational Knowledge Map of COVID-19,0.6824
-What is COVID-19?,5,2005.11277v1,Infections and Identified Cases of COVID-19 from Random Testing Data,0.6815
